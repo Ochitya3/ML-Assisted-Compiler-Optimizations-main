@@ -1,0 +1,4 @@
+add,sub,mul,div,load,store,call,icmp,br,phi,ret,file
+3,0,0,0,8,7,2,1,4,0,2,sum.ll
+3,0,0,0,1,0,3,0,0,0,1,taking_input.ll
+7,0,0,0,9,7,6,0,0,0,1,"variables,_data_types_and_type_conversion.ll"
